@@ -1,6 +1,6 @@
 ---
 trigger: glob
-globs: `montajes/**`
+globs: "montajes/**"
 ---
 
 # Regla: Restricción de Comandos en Rutas SSHFS
