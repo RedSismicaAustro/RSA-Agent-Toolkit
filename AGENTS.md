@@ -51,7 +51,7 @@ Los skills globales están en `.agents/skills/`. Además, skills especializadas 
 | `consulta_historica` | Preguntas sobre el pasado de proyectos | Enruta la consulta a través del índice federado |
 | `generar_contexto` | "genera el contexto de [archivo]" | Genera documentación de contexto técnico en el proyecto |
 | `extraer_adr` | "extrae un ADR sobre [decisión]" | Documenta una decisión de arquitectura |
-| `sincronizar_toolkit` | "sincroniza el toolkit" | Copia `.agents/` y `AGENTS.md` a `git/` raíz |
+| `sincronizar_toolkit` | "sincroniza el toolkit" / "actualiza el toolkit [en windows|linux]" | Copia `.agents/`, `AGENTS.md` y `scripts/` (según SO) a `git/` raíz |
 | `crear_transicion_tecnica` | "crea un archivo de transición técnica" o "genera la transición técnica" | Genera el documento de transición semántica en docs/progress/ |
 | `planning_guide` | "planifica [tarea]" o "crea un blueprint para [objetivo]" | Explora el codebase y genera un blueprint estructurado en docs/blueprints/ |
 | `execution_guide` | "ejecuta el blueprint [nombre]" o "implementa el plan" | Ejecuta un blueprint al pie de la letra sin improvisar ni desviarse del plan |
@@ -74,4 +74,4 @@ Las reglas detalladas están en `.agents/rules/`. Resumen:
 
 ## 🔧 Sincronización del Toolkit
 
-Este archivo (`AGENTS.md`) y el directorio `.agents/` en `git/` son copias de `rsa/RSA-Agent-Toolkit/`. Para actualizarlos tras un pull del toolkit, di: **"sincroniza el toolkit"**.
+Este archivo (`AGENTS.md`), el directorio `.agents/` y los scripts operativos en `scripts/` dentro de `git/` provienen de `rsa/RSA-Agent-Toolkit/`. Para actualizarlos tras un pull del toolkit, di: **"sincroniza el toolkit"** (o especifica **"actualiza el toolkit en windows"** / **"en linux"**).

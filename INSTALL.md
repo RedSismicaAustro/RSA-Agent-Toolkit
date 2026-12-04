@@ -41,9 +41,9 @@ cp rsa/RSA-Agent-Toolkit/AGENTS.md AGENTS.md
 
 Después de hacer `git pull` en `RSA-Agent-Toolkit`, simplemente di al agente:
 
-> **"sincroniza el toolkit"**
+> **"sincroniza el toolkit"** *(o explícitamente: **"actualiza el toolkit en windows"** / **"actualiza el toolkit en linux"**)*
 
-El agente copiará automáticamente todos los archivos y paquetes de skills actualizados. Funciona igual en W11 y WSL.
+El agente copiará automáticamente las reglas, skills, `AGENTS.md` y los scripts de `scripts/` correspondientes al sistema operativo (`Windows` o `Linux/WSL`). En Windows respeta tu `git/scripts/montajes.json` existente para no sobrescribir configuraciones locales.
 
 ---
 
@@ -67,6 +67,7 @@ git/
 │       ├── execution_guide/SKILL.md
 │       ├── diagnostico_tecnico/SKILL.md
 │       └── despliegue_release/SKILL.md
+├── scripts/                      # Copiado desde RSA-Agent-Toolkit/scripts/{Windows|Linux}
 └── AGENTS.md
 ```
 

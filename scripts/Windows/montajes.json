@@ -1,0 +1,73 @@
+{
+  "montajes_dir": "../montajes",
+  "sshfs_bin_dir": "C:\\Program Files\\SSHFS-Win\\bin",
+  "opciones_sshfs": [
+    "idmap=user",
+    "reconnect"
+  ],
+  "dispositivos": [
+    {
+      "id": "dig01",
+      "nombre": "Digitalizador DEV2 (DIG01)",
+      "habilitado": true,
+      "host": "10.22.147.97",
+      "usuario": "rsa",
+      "puerto": 22,
+      "llave_ssh": "~/.ssh/id_ed25519_dig01",
+      "ruta_remota": "/home/rsa/git",
+      "carpeta_local": "DEV2-Digitalizador",
+      "alias": [
+        "dev2",
+        "digitalizador",
+        "dev2-digitalizador"
+      ]
+    },
+    {
+      "id": "dev0",
+      "nombre": "Acelerógrafo DEV0",
+      "habilitado": false,
+      "host": "",
+      "usuario": "rsa",
+      "puerto": 22,
+      "llave_ssh": "",
+      "ruta_remota": "/home/rsa/git/RSA-Acelerografo",
+      "carpeta_local": "acelerografo-DEV0",
+      "alias": [
+        "dev00",
+        "acelerografo",
+        "acelerografo-dev0"
+      ]
+    },
+    {
+      "id": "pi",
+      "nombre": "Servidor Pi",
+      "habilitado": true,
+      "host": "10.22.147.55",
+      "usuario": "rsa",
+      "puerto": 22,
+      "llave_ssh": "~/.ssh/id_server-pi",
+      "ruta_remota": "/home/rsa/git",
+      "carpeta_local": "server-pi",
+      "alias": [
+        "server-pi",
+        "servidor-pi"
+      ]
+    },
+    {
+      "id": "ubuntu",
+      "nombre": "Servidor Ubuntu",
+      "habilitado": true,
+      "host": "10.22.147.102",
+      "usuario": "rsa",
+      "puerto": 22,
+      "llave_ssh": "~/.ssh/rsa-server",
+      "ruta_remota": "/home/rsa/git",
+      "carpeta_local": "server-ubuntu",
+      "alias": [
+        "server-ubuntu",
+        "ubuntu-server",
+        "servidor-ubuntu"
+      ]
+    }
+  ]
+}

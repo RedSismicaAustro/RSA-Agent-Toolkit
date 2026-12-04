@@ -36,7 +36,7 @@ Comandos de activación directa para las skills del toolkit cuando necesites una
 
 | Necesidad | Prompt |
 |-----------|--------|
-| Actualizar `.agents/` y `AGENTS.md` en `git/` tras un `git pull` | `sincroniza el toolkit` |
+| Actualizar `.agents/`, `AGENTS.md` y `scripts/` según SO tras un `git pull` | `sincroniza el toolkit` *(o `actualiza el toolkit en windows` / `en linux`)* |
 | Consultar historia o decisiones previas | `consulta histórica sobre [TEMA]` |
 | Planificar un cambio complejo antes de editar | `planifica [OBJETIVO]` |
 | Ejecutar un blueprint ya aprobado | `ejecuta el blueprint [NOMBRE]` |

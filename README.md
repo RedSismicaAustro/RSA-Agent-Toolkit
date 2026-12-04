@@ -37,6 +37,9 @@ RSA-Agent-Toolkit/
 │   ├── contexto_script.md       # Plantilla para contextos técnicos
 │   ├── sesion.md                # Plantilla para bitácoras de sesión
 │   └── adr.md                   # Plantilla para ADRs
+├── scripts/
+│   ├── Linux/                   # Scripts SSHFS y autocompletado para Linux/WSL
+│   └── Windows/                 # Gestor SSHFS (.bat, .ps1, montajes.json) para W11
 ├── AGENTS.md                    # Guía del agente (se copia a git/ raíz)
 ├── INSTALL.md                   # Instrucciones de instalación
 └── README.md                    # Este archivo
@@ -57,7 +60,7 @@ RSA-Agent-Toolkit/
 2. En tu próxima sesión con el agente IA, di:
    > *"sincroniza el toolkit"*
 
-   El agente copiará automáticamente `.agents/` y `AGENTS.md` a `git/`.
+   El agente copiará automáticamente `.agents/`, `AGENTS.md` y los `scripts/` del sistema operativo correspondiente a `git/`.
 
 ### Opción B: Copia manual (inicial)
 
@@ -89,6 +92,7 @@ Luego, en el IDE con el agente activo, di: **"sincroniza el toolkit"**.
 ```
 git/                              ← Workspace raíz del IDE
 ├── .agents/                      ← Copiado desde RSA-Agent-Toolkit/
+├── scripts/                      ← Copiado desde RSA-Agent-Toolkit/scripts/{OS}
 ├── AGENTS.md                     ← Copiado desde RSA-Agent-Toolkit/
 ├── rsa/
 │   ├── RSA-Agent-Toolkit/        ← Este repo (fuente canónica)
