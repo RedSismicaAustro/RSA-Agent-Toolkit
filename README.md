@@ -27,6 +27,10 @@ RSA-Agent-Toolkit/
 │       ├── diagnostico_tecnico/SKILL.md # Diagnóstico de fallas en docs/analysis/
 │       ├── despliegue_release/SKILL.md  # Asistente interactivo de release y despliegue
 │       └── desplegar_repositorio_proyecto/SKILL.md # Inicializar repositorios en RSA-Proyectos
+├── docs/
+│   ├── prompts_recurrentes.md   # Prompts estándar de inicio, flujo y cierre de sesión
+│   ├── comandos_entorno.md      # Comandos de clonación, SSHFS, rsync, Git y Docker
+│   └── progress/                # Documentos de transición técnica del toolkit
 ├── plantillas/
 │   ├── AGENTS.md                # Plantilla genérica para proyectos RSA
 │   ├── AGENTS_WSL.md            # Variante para WSL

@@ -72,22 +72,20 @@ git/
 
 ---
 
-## Prompts de Inicio Recomendados
+## Guías y Prompts Sincronizados
 
-Guarda estos prompts en tu `git/README.md` como referencia rápida:
+Los prompts recurrentes y comandos operativos del entorno ya viven versionados dentro de este repositorio para evitar copias manuales entre PCs:
 
-**Inicio de sesión:**
-```
+- **Prompts recurrentes:** `rsa/RSA-Agent-Toolkit/docs/prompts_recurrentes.md`
+- **Comandos de entorno (Git, SSHFS, rsync, Docker):** `rsa/RSA-Agent-Toolkit/docs/comandos_entorno.md`
+
+**Inicio rápido de sesión:**
+```text
 Para esta sesión, nuestro directorio de trabajo exclusivo será [DIRECTORIO].
 No modifiques ni busques archivos fuera de esta ruta a menos que te lo pida.
 ```
 
-**Volcado de bitácora:**
-```
-ejecuta el volcado de bitácora
-```
-
-**Sincronizar toolkit:**
-```
+**Sincronizar toolkit tras un `git pull`:**
+```text
 sincroniza el toolkit
 ```
